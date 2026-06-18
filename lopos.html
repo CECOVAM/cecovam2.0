@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CECOVAM TECSUM — Estudio Creativo | Azul</title>
+  <!-- Google Fonts + Font Awesome 6 -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <link rel="stylesheet" href="lopo.css" />
+</head>
+<body>
+
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<header class="navbar">
+    <a class="logo" href="#">TECSUM</a>
+
+    <nav class="nav-main">
+       <a href="PROGRAMACION.html">PROGRAMACIÓN</a>
+        <a href="diseño.html">DISEÑO GRÁFICO</a>
+        <a href="gastro.html">GASTRONOMÍA</a>
+        <a href="enfermeria.html">ENFERMERÍA</a>
+        <a href="contabilidad.html">CONTABILIDAD</a>
+    </nav>
+
+    <div class="menu-wrap">
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" autocomplete="off">
+        <label for="menu-toggle" class="hamburger">
+            <span>MÁS</span>
+            <div class="hbars"><i></i><i></i><i></i></div>
+        </label>
+
+        <nav class="drawer">
+            <label for="menu-toggle" class="drawer-close">&times;</label>
+            <div class="mobile-only">
+                <div class="drawer-label">Carreras</div>
+                <a href="PROGRAMACION.html">PROGRAMACIÓN</a>
+        <a href="diseño.html">DISEÑO GRÁFICO</a>
+        <a href="gastro.html">GASTRONOMÍA</a>
+        <a href="enfermeria.html">ENFERMERÍA</a>
+        <a href="contabilidad.html">CONTABILIDAD</a>
+            </div>
+            <div class="drawer-label">Otras Carreras</div>
+            <a href="asisten.html">ASISTENTE EDUCATIVO</a>
+            <a href="belleza.html">BELLESA</a>
+            <a href="linse.html" class="active">INGENIERÍAS</a>
+           
+        </nav>
+    </div>
+</header>
+
+
+<section id="hero">
+  <div class="hero-bg"></div>
+  <!-- Imagen grande de fondo detrás de CECOVAM TECSUM -->
+  <div class="hero-backdrop"></div>
+  <div class="hero-lines"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow"><i class="fas fa-gem"></i> Studio Creativo — 2026</p>
+    <h1>
+      <span class="line"><span>GRUPO</span></span>
+      <span class="line"><span>CECOVAM</span></span>
+      <span class="line"><span>TECSUM</span></span>
+    </h1>
+    <p class="hero-sub"><i class="fas fa-feather-alt"></i> Creamos experiencias digitales que fusionan elegancia atemporal con innovación de vanguardia.</p>
+    <div class="hero-cta">
+      <button class="btn-primary" onclick="document.getElementById('works').scrollIntoView({behavior:'smooth'})"><span>Ver Proyectos <i class="fas fa-arrow-right"></i></span></button>
+      <a href="#about" class="btn-text">Conoce más <i class="fas fa-long-arrow-alt-right"></i></a>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<div class="marquee-section">
+  <div class="marquee-track">
+    <span class="marquee-item"><i class="fas fa-palette"></i> Diseño Digital <span class="dot">✦</span></span>
+    <span class="marquee-item"><i class="fas fa-trademark"></i> Branding <span class="dot">✦</span></span>
+    <span class="marquee-item"><i class="fas fa-laptop-code"></i> Experiencias Web <span class="dot">✦</span></span>
+    <span class="marquee-item"><i class="fas fa-eye"></i> Identidad Visual <span class="dot">✦</span></span>
+    <span class="marquee-item"><i class="fas fa-chart-line"></i> Estrategia Creativa <span class="dot">✦</span></span>
+    <span class="marquee-item"><i class="fas fa-palette"></i> Diseño Digital <span class="dot">✦</span></span>
+    <span class="marquee-item"><i class="fas fa-trademark"></i> Branding <span class="dot">✦</span></span>
+    <span class="marquee-item"><i class="fas fa-laptop-code"></i> Experiencias Web <span class="dot">✦</span></span>
+    <span class="marquee-item"><i class="fas fa-drawing"></i> Identidad Visual <span class="dot">✦</span></span>
+    <span class="marquee-item"><i class="fas fa-chart-line"></i> Estrategia Creativa <span class="dot">✦</span></span>
+  </div>
+</div>
+
+<section id="about">
+  <div class="about-visual reveal">
+    <div class="about-frame"></div>
+    <div class="about-img">
+      <img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="equipo creativo estudio">
+    </div>
+    <div class="about-tag"><i class="fas fa-star-of-life"></i> Est. 2018</div>
+  </div>
+  <div class="about-copy">
+    <p class="section-label reveal"><i class="fas fa-crown"></i> Sobre Nosotros</p>
+    <h2 class="reveal">Donde la <em>visión</em><br>se convierte en arte.</h2>
+    <p class="about-text reveal"><i class="fas fa-quote-left" style="margin-right: 8px; opacity:0.6;"></i> Somos un estudio boutique especializado en la creación de identidades de marca y experiencias digitales que capturan la esencia única de cada cliente.</p>
+    <p class="about-text reveal">Nuestra filosofía combina rigor estético con pensamiento estratégico, produciendo resultados que perduran en el tiempo.</p>
+    <div class="stats reveal">
+      <div><div class="stat-num">180+</div><div class="stat-label"><i class="fas fa-project-diagram"></i> Proyectos</div></div>
+      <div><div class="stat-num">8</div><div class="stat-label"><i class="fas fa-calendar-alt"></i> Años</div></div>
+      <div><div class="stat-num">40+</div><div class="stat-label"><i class="fas fa-heart"></i> Clientes</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="services-header reveal">
+    <p class="section-label"><i class="fas fa-cogs"></i> Lo que hacemos</p>
+    <h2>Nuestros <em>servicios</em></h2>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <div class="service-num">01</div>
+      <div class="service-icon"><i class="fas fa-gem"></i></div>
+      <div class="service-title">Branding & Identidad</div>
+      <p class="service-desc">Construimos marcas con carácter propio — desde la estrategia hasta el sistema visual completo.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-num">02</div>
+      <div class="service-icon"><i class="fas fa-globe"></i></div>
+      <div class="service-title">Diseño Web</div>
+      <p class="service-desc">Interfaces digitales que equilibran belleza funcional con experiencias de usuario excepcionales.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-num">03</div>
+      <div class="service-icon"><i class="fas fa-lightbulb"></i></div>
+      <div class="service-title">Dirección Creativa</div>
+      <p class="service-desc">Visión estratégica que cohesiona todas las expresiones visuales de tu marca en un relato coherente.</p>
+    </div>
+  </div>
+</section>
+
+<section id="works">
+  <div class="works-header reveal">
+    <div>
+      <p class="section-label"><i class="fas fa-th-large"></i> Portafolio</p>
+      <h2>Principales <em>Especialidades</em></h2>
+    </div>
+    
+  </div>
+  <div class="works-grid reveal">
+    <!-- Cada work-item redirige a otra página al hacer clic -->
+    <div class="work-item" data-url="gastro.html">
+      <div class="work-bg"><img src="https://gourmetdemexico.com.mx/wp-content/uploads/2016/08/revista_wp-content_uploads_output_4mIRVU.gif"><div class="work-pattern"></div></div>
+      <div class="work-num">001</div>
+      <div class="work-info"><div class="work-cat"><i class="fas fa-utensils"></i> Branding · Web</div><div class="work-name">Gastronomía</div></div>
+    </div>
+    <div class="work-item" data-url="diseño.html">
+      <div class="work-bg"><img src="https://b1763018.smushcdn.com/1763018/wp-content/uploads/2018/01/diseno-grafico-mitos-disenador-grafico-working.gif?lossy=1&strip=1&webp=1" alt="diseño gráfico publicitario"><div class="work-pattern"></div></div>
+      <div class="work-num">002</div>
+      <div class="work-info"><div class="work-cat"><i class="fas fa-eye"></i> Identidad Visual</div><div class="work-name">Diseño Publicitario</div></div>
+    </div>
+    <div class="work-item" data-url="PROGRAMACION.html">
+      <div class="work-bg"><img src="https://cdn.dribbble.com/userupload/42421979/file/original-2b972d38662cf2d12fede3d824f906bd.gif" alt="programación y tecnología"><div class="work-pattern"></div></div>
+      <div class="work-num">003</div>
+      <div class="work-info"><div class="work-cat"><i class="fas fa-desktop"></i> Dirección Creativa</div><div class="work-name">Programación</div></div>
+    </div>
+    <div class="work-item" data-url="contabilidad.html">
+      <div class="work-bg"><img src="https://universidadvirtualcnci.mx/wp-content/uploads/2024/07/ASESORIA-PANIAGUA-003.gif" alt="contabilidad finanzas"><div class="work-pattern"></div></div>
+      <div class="work-num">004</div>
+      <div class="work-info"><div class="work-cat"><i class="fas fa-chart-pie"></i> Experiencia Digital</div><div class="work-name">Contabilidad Estratégica</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact-inner">
+    <span class="contact-label reveal"><i class="fas fa-comment-dots"></i> Hablemos</span>
+    <h2 class="contact-title reveal">¿Listo para crear algo <em>extraordinario?</em></h2>
+    <p class="contact-sub reveal">Cada gran proyecto comienza con una conversación. Cuéntanos tu visión.</p>
+    <a href="mailto:tecsum.contacto@gmail.com" class="contact-email reveal"><i class="fas fa-envelope"></i> publi_ceco1985@hotmail.com </a>
+    <div style="margin-top: 2rem; display: flex; gap: 1.5rem; justify-content: center;" class="reveal">
+      <i class="fab fa-instagram" style="font-size: 1.3rem;"></i>
+      <i class="fa fa-phone-square" style="font-size: 1.3rem;"></i>
+      <i class="fab fa-facebook-square" style="font-size: 1.3rem;"></i>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">TECSUM</div>
+  <div class="footer-copy">© 2026 CECOVAM · TECSUM — Todos los derechos reservados</div>
+  <div class="footer-socials">
+    <a href="https://www.instagram.com/gcecovam?igsh=cnZxN2V4OTdrdnA2"><i class="fab fa-instagram"></i> Instagram</a>
+    <a><i class="	fa fa-phone-square"></i> WhatsApp</a>
+    <a href="https://www.facebook.com/share/1CLwQR9JLK/?mibextid=wwXIfr"><i class="fab fa-facebook-square"></i> Facebook</a>
+  </div>
+</footer>
+
+<script src="lop1.js"></script>
+</body>
+</html>

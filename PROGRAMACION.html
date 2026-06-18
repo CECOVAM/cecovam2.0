@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>TECSUM — Programación | Carrera Técnica Profesional</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="PROGRA2.css">
+</head>
+<body>
+
+<div class="ambient"></div>
+
+<!-- ═══════════════════════════════════════════
+     NAVBAR
+════════════════════════════════════════════ -->
+    <header class="navbar">
+    <a class="logo" href="#">TECSUM</a>
+
+    <nav class="nav-main">
+       <a href="PROGRAMACION.html">PROGRAMACIÓN</a>
+        <a href="diseño.html">DISEÑO GRÁFICO</a>
+        <a href="gastro.html">GASTRONOMÍA</a>
+        <a href="enfermeria.html">ENFERMERÍA</a>
+        <a href="contabilidad.html">CONTABILIDAD</a>
+    </nav>
+
+    <div class="menu-wrap">
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" autocomplete="off">
+        <label for="menu-toggle" class="hamburger">
+            <span>MÁS</span>
+            <div class="hbars"><i></i><i></i><i></i></div>
+        </label>
+
+        <nav class="drawer">
+            <label for="menu-toggle" class="drawer-close">&times;</label>
+            <div class="mobile-only">
+                <div class="drawer-label">Carreras</div>
+                <a href="PROGRAMACION.html">PROGRAMACIÓN</a>
+        <a href="diseño.html">DISEÑO GRÁFICO</a>
+        <a href="gastro.html">GASTRONOMÍA</a>
+        <a href="enfermeria.html">ENFERMERÍA</a>
+        <a href="contabilidad.html">CONTABILIDAD</a>
+            </div>
+            <div class="drawer-label">Otras Carreras</div>
+            <a href="asisten.html">ASISTENTE EDUCATIVO</a>
+            <a href="belleza.html">BELLESA</a>
+            <a href="linse.html" class="active">INGENIERÍAS</a>
+           
+        </nav>
+    </div>
+</header>
+<!-- ═══════════════════════════════════════════
+     MAIN CONTENT 
+════════════════════════════════════════════ -->
+<main class="page">
+    
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <video autoplay muted loop playsinline poster="https://placehold.co/1920x1080/0d1117/4f8ef7?text=Programacion">
+            <source src="d:\proyecto final tecsum\video 4\177224-857004294_medium.mp4" type="video/mp4">
+            Tu navegador no soporta videos.
+        </video>
+        <div class="hero-overlay">
+            <div class="hero-tag">Carrera Técnica en Programación</div>
+            <h1>Construye el futuro con código</h1>
+            <p>Formamos desarrolladores full-stack con habilidades en los lenguajes más demandados del mercado.</p>
+        </div>
+    </section>
+
+    <!-- STATS BAND -->
+    <div class="stats">
+        <div class="stat-item">
+            <div class="stat-num" data-target="4">0</div>
+            <div class="stat-label">Módulos especializados</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-num" data-target="16">0</div>
+            <div class="stat-label">Materias del plan</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-num" data-target="95">0</div>
+            <div class="stat-label">% Empleabilidad</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-num" data-target="2">0</div>
+            <div class="stat-label">Años de formación</div>
+        </div>
+    </div>
+
+    <!-- MÓDULOS DE LA CARRERA -->
+    <section>
+        <div class="section-eyebrow">Módulos de la Carrera</div>
+        <div class="modules">
+            <article class="module-card">
+                <div class="mod-image">
+                    <img src="https://images.unsplash.com/photo-1587620962725-abab7fe55159?w=800&h=500&fit=crop" alt="Desarrollo de Software">
+                </div>
+                <div class="mod-content">
+                    <div class="mod-num">Módulo 01</div>
+                    <h2 class="mod-title">DESARROLLO DE SOFTWARE</h2>
+                    <p class="mod-desc">Escritura de código efectivo en múltiples lenguajes como C++, C# y Python. Fundamentos sólidos para construir aplicaciones robustas y escalables.</p>
+                    <div class="mod-tags">
+                        <span class="mod-tag">C++</span>
+                        <span class="mod-tag">C#</span>
+                        <span class="mod-tag">Python</span>
+                    </div>
+                    <div class="mod-icons">
+                        <img src="https://cdn-icons-png.flaticon.com/512/6132/6132222.png" alt="C++">
+                        <img src="https://cdn-icons-png.flaticon.com/512/6132/6132221.png" alt="C#">
+                        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png" alt="Python">
+                    </div>
+                </div>
+            </article>
+
+            <article class="module-card">
+                <div class="mod-image">
+                    <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=800&h=500&fit=crop" alt="Bases de Datos">
+                </div>
+                <div class="mod-content">
+                    <div class="mod-num">Módulo 02</div>
+                    <h2 class="mod-title">BASES DE DATOS</h2>
+                    <p class="mod-desc">Uso avanzado de bases de datos, estructura de datos, optimización de algoritmos y manejo de SQL, MySQL y NoSQL para la gestión eficiente de información.</p>
+                    <div class="mod-tags">
+                        <span class="mod-tag">SQL</span>
+                        <span class="mod-tag">MySQL</span>
+                        <span class="mod-tag">NoSQL</span>
+                    </div>
+                    <div class="mod-icons">
+                        <img src="https://cdn-icons-png.flaticon.com/512/4299/4299957.png" alt="SQL">
+                        <img src="https://cdn-icons-png.flaticon.com/512/919/919836.png" alt="MySQL">
+                        <img src="https://cdn-icons-png.flaticon.com/512/2772/2772128.png" alt="NoSQL">
+                    </div>
+                </div>
+            </article>
+
+            <article class="module-card">
+                <div class="mod-image">
+                    <img src="https://images.unsplash.com/photo-1627398242454-45a1465c2479?w=800&h=500&fit=crop" alt="Frontend y Backend">
+                </div>
+                <div class="mod-content">
+                    <div class="mod-num">Módulo 03</div>
+                    <h2 class="mod-title">FRONTEND & BACKEND</h2>
+                    <p class="mod-desc">Tecnologías de servidor, integración con bases de datos, y dominio completo de HTML, CSS y JavaScript para crear experiencias web completas.</p>
+                    <div class="mod-tags">
+                        <span class="mod-tag">HTML</span>
+                        <span class="mod-tag">CSS</span>
+                        <span class="mod-tag">JavaScript</span>
+                    </div>
+                    <div class="mod-icons">
+                        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968267.png" alt="HTML">
+                        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968242.png" alt="CSS">
+                        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png" alt="JS">
+                    </div>
+                </div>
+            </article>
+
+            <article class="module-card">
+                <div class="mod-image">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&h=500&fit=crop" alt="Soluciones Lógicas">
+                </div>
+                <div class="mod-content">
+                    <div class="mod-num">Módulo 04</div>
+                    <h2 class="mod-title">SOLUCIONES LÓGICAS</h2>
+                    <p class="mod-desc">Solución de desafíos con lógica y creatividad, desarrollando habilidades de comunicación efectiva y trabajo colaborativo en equipo.</p>
+                    <div class="mod-tags">
+                        <span class="mod-tag">Lógica</span>
+                        <span class="mod-tag">Creatividad</span>
+                        <span class="mod-tag">Trabajo en Equipo</span>
+                    </div>
+                    <div class="mod-icons">
+                        <img src="https://cdn-icons-png.flaticon.com/512/1998/1998592.png" alt="Lógica">
+                        <img src="https://cdn-icons-png.flaticon.com/512/1005/1005141.png" alt="Creatividad">
+                        <img src="https://cdn-icons-png.flaticon.com/512/3050/3050486.png" alt="Equipo">
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- MATERIAS -->
+    <section class="subjects">
+        <div class="section-eyebrow">Plan de Estudios</div>
+        <h2>Materias que dominarás</h2>
+        <div class="subjects-grid">
+            <div class="sub-card"><img class="sub-icon" src="https://cdn-icons-png.flaticon.com/512/1998/1998592.png" alt=""><div class="sub-info"><div class="sub-num">01</div><div class="sub-name">Lógica de Programación</div></div></div>
+            <div class="sub-card"><img class="sub-icon" src="https://cdn-icons-png.flaticon.com/512/6132/6132222.png" alt=""><div class="sub-info"><div class="sub-num">02</div><div class="sub-name">Programación en C++</div></div></div>
+            <div class="sub-card"><img class="sub-icon" src="https://cdn-icons-png.flaticon.com/512/6132/6132221.png" alt=""><div class="sub-info"><div class="sub-num">03</div><div class="sub-name">Programación en C#</div></div></div>
+            <div class="sub-card"><img class="sub-icon" src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png" alt=""><div class="sub-info"><div class="sub-num">04</div><div class="sub-name">Python Avanzado</div></div></div>
+            <div class="sub-card"><img class="sub-icon" src="https://cdn-icons-png.flaticon.com/512/5968/5968267.png" alt=""><div class="sub-info"><div class="sub-num">05</div><div class="sub-name">HTML5 y CSS3</div></div></div>
+            <div class="sub-card"><img class="sub-icon" src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png" alt=""><div class="sub-info"><div class="sub-num">06</div><div class="sub-name">JavaScript y Frameworks</div></div></div>
+            <div class="sub-card"><img class="sub-icon" src="https://cdn-icons-png.flaticon.com/512/4299/4299957.png" alt=""><div class="sub-info"><div class="sub-num">07</div><div class="sub-name">Bases de Datos SQL</div></div></div>
+            <div class="sub-card"><img class="sub-icon" src="https://cdn-icons-png.flaticon.com/512/919/919836.png" alt=""><div class="sub-info"><div class="sub-num">08</div><div class="sub-name">MySQL y NoSQL</div></div></div>
+            <div class="sub-card"><img class="sub-icon" src="https://cdn-icons-png.flaticon.com/512/1674/1674804.png" alt=""><div class="sub-info"><div class="sub-num">09</div><div class="sub-name">Desarrollo Móvil</div></div></div>
+            <div class="sub-card"><img class="sub-icon" src="https://cdn-icons-png.flaticon.com/512/2910/2910791.png" alt=""><div class="sub-info"><div class="sub-num">10</div><div class="sub-name">Estructura de Datos</div></div></div>
+            <div class="sub-card"><img class="sub-icon" src="https://cdn-icons-png.flaticon.com/512/6320/6320852.png" alt=""><div class="sub-info"><div class="sub-num">11</div><div class="sub-name">Optimización de Algoritmos</div></div></div>
+            <div class="sub-card"><img class="sub-icon" src="https://cdn-icons-png.flaticon.com/512/4248/4248448.png" alt=""><div class="sub-info"><div class="sub-num">12</div><div class="sub-name">DevOps y Control de Versiones</div></div></div>
+        </div>
+    </section>
+
+    <!-- CAMPO LABORAL -->
+    <section>
+        <div class="section-eyebrow">Salidas profesionales</div>
+        <h2 class="section-title">Campo Laboral</h2>
+        <div class="workfield-grid">
+            <div class="work-card"><span>💻</span> Programador Junior</div>
+            <div class="work-card"><span>🌐</span> Desarrollo Web</div>
+            <div class="work-card"><span>🖥️</span> Desarrollo de Software</div>
+            <div class="work-card"><span>📱</span> Desarrollo de Aplicaciones</div>
+            <div class="work-card"><span>✨</span> Freelance</div>
+            <div class="work-card"><span>📚</span> Docencia en Programación</div>
+            <div class="work-card"><span>🗄️</span> Desarrollo de Bases de Datos</div>
+        </div>
+    </section>
+
+    <!-- PERFIL DE INGRESO Y EGRESO -->
+    <section class="profiles-section">
+        <div class="profile-block ingreso">
+            <div class="profile-header"><span class="profile-badge">🎯</span><h2>Perfil de Ingreso</h2></div>
+            <div class="profile-tags">
+                <span class="profile-tag">💡 Interés en tecnología</span>
+                <span class="profile-tag">🧠 Pensamiento lógico</span>
+                <span class="profile-tag">🔍 Análisis de problemas</span>
+                <span class="profile-tag">🤝 Trabajo en equipo</span>
+            </div>
+        </div>
+        <div class="profile-block egreso">
+            <div class="profile-header"><span class="profile-badge">🏆</span><h2>Perfil de Egreso</h2></div>
+            <div class="egreso-grid">
+                <div class="egreso-item"><div class="egreso-icon">💻</div><div class="egreso-content"><h4>Desarrollo de Software</h4><ul><li>Escritura de código efectivo</li><li>Manejo de distintos lenguajes: C++, C#, Python</li></ul></div></div>
+                <div class="egreso-item"><div class="egreso-icon">🗄️</div><div class="egreso-content"><h4>Bases de Datos</h4><ul><li>Uso avanzado de bases de datos</li><li>Estructura de datos y optimización de algoritmos</li><li>MySQL y NoSQL</li></ul></div></div>
+                <div class="egreso-item"><div class="egreso-icon">🌐</div><div class="egreso-content"><h4>Frontend y Backend</h4><ul><li>Tecnologías de servidor</li><li>Integración con bases de datos</li><li>HTML, CSS, JavaScript</li></ul></div></div>
+                <div class="egreso-item"><div class="egreso-icon">🧩</div><div class="egreso-content"><h4>Soluciones Lógicas</h4><ul><li>Solución de desafíos con lógica y creatividad</li><li>Habilidades de comunicación efectiva</li><li>Trabajo colaborativo en equipo</li></ul></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- METODOLOGÍA DE ENSEÑANZA -->
+    <section>
+        <div class="section-eyebrow">Aprendizaje inmersivo</div>
+        <h2 class="section-title">Metodología de Enseñanza</h2>
+        <div class="method-grid">
+            <div class="method-card"><div class="method-icon">📖</div><h3>Clases Teóricas</h3><p>Explicación de fundamentos y conceptos clave</p></div>
+            <div class="method-card"><div class="method-icon">🔬</div><h3>Prácticas de Laboratorio</h3><p>Aplicación de teoría en entornos prácticos</p></div>
+            <div class="method-card"><div class="method-icon">👨‍🏫</div><h3>Tutorías y Apoyo</h3><p>Acompañamiento técnico y resolución de dudas</p></div>
+            <div class="method-card"><div class="method-icon">✍️</div><h3>Resolución de Ejercicios</h3><p>Ejercitación continua para reforzar aprendizajes</p></div>
+            <div class="method-card"><div class="method-icon">🔄</div><h3>Aprendizaje por Repetición</h3><p>Fortalecimiento de habilidades con práctica constante</p></div>
+            <div class="method-card"><div class="method-icon">👥</div><h3>Trabajo Individual o en Grupo</h3><p>Desarrollo de proyectos asignados con entrega de resultados</p></div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         UBICACIÓN Y MAPA
+    ═══════════════════════════════════════════ -->
+    <section class="location-section">
+        <div class="section-eyebrow">Visítanos</div>
+        <h2 class="section-title">Nuestra Ubicación</h2>
+        <div class="location-container">
+            <div class="location-info">
+                <div class="location-address">
+                    <span class="location-icon">📍</span>
+                    <div>
+                        <h3>Dirección Principal</h3>
+                        <p>Av. Insurgentes Sur 1234, Col. Del Valle<br>Ciudad de México, CDMX, C.P. 03100</p>
+                    </div>
+                </div>
+                <div class="location-details">
+                    <div class="detail-item">
+                        <span class="detail-icon">📞</span>
+                        <div>
+                            <strong>Teléfono:</strong>
+                            <p>+52 (55) 1234 5678</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-icon">✉️</span>
+                        <div>
+                            <strong>Correo:</strong>
+                            <p>info@tecsum.com</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-icon">🕒</span>
+                        <div>
+                            <strong>Horario de atención:</strong>
+                            <p>Lunes a Viernes: 9:00 - 19:00<br>Sábados: 9:00 - 14:00</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="https://maps.app.goo.gl/dY5waA5kseFdswjg6" class="map-direction-btn" target="_blank">Cómo llegar →</a>
+            </div>
+            <div class="location-map">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3761.5929870630143!2d-99.23434339999997!3d19.473107499999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d203aad2c20309%3A0xe1a4be1d66c870a!2sCECOVAM!5e0!3m2!1ses!2smx!4v1780944420426!5m2!1ses!2smx" 
+                    width="100%" 
+                    height="100%" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA con WhatsApp -->
+    <section class="cta">
+        <h2>¿Listo para empezar tu futuro?</h2>
+        <p>Inscríbete ahora y comienza tu camino en el mundo de la programación</p>
+        <button class="cta-btn" id="whatsappBtn">Inscribirme ahora →</button>
+    </section>
+</main>
+
+<!-- ═══════════════════════════════════════════
+     FOOTER con correo y redes sociales
+════════════════════════════════════════════ -->
+<footer>
+    <div class="footer-col">
+        <p>© 2026 TECSUM — Todos los derechos reservados.</p>
+        <p class="footer-email">📧 <a href="mailto:info@tecsum.com">info@tecsum.com</a></p>
+    </div>
+    <div class="footer-social">
+        <a href="#" class="social-link" aria-label="Facebook">📘 Facebook</a>
+        <a href="#" class="social-link" aria-label="Instagram">📷 Instagram</a>
+        <a href="#" class="social-link" aria-label="Twitter">🐦 Twitter</a>
+        <a href="#" class="social-link" aria-label="LinkedIn">🔗 LinkedIn</a>
+    </div>
+    <div class="footer-links">
+        <a href="#">Aviso de privacidad</a>
+        <a href="#">Términos y condiciones</a>
+        <a href="#">Contacto</a>
+    </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════
+     FLOATING CONTROLS
+════════════════════════════════════════════ -->
+<button class="ctrl-btn btn-back" onclick="history.back()">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+    Volver
+</button>
+
+<audio id="bg-music" loop>
+    <source src="#" type="audio/mpeg">
+</audio>
+
+<button class="ctrl-btn btn-music" id="music-btn">
+    <svg class="icon-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+    <svg class="icon-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+    <span id="music-label">Música</span>
+</button>
+
+<script src="PROGRA.js"></script>
+</body>
+</html>
